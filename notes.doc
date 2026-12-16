@@ -1,0 +1,4 @@
+Run a MCP server
+
+uv run mcp dev main.py
+
